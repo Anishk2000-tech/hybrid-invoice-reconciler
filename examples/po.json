@@ -1,0 +1,35 @@
+{
+  "poNumber": "PO-2026-0842",
+  "poDate": "2026-11-15",
+  "vendorName": "Apex Industrial Precision Pvt Ltd",
+  "vendorGstin": "29AABCU9603R1ZJ",
+  "buyerName": "Meridian Robotics India Pvt Ltd",
+  "buyerGstin": "27AAACP3680L1Z4",
+  "placeOfSupplyStateCode": "27",
+  "currency": "INR",
+  "lineItems": [
+    {
+      "lineNumber": 1,
+      "sku": "SRV-MTR-400W",
+      "description": "400W AC Brushless Servo Motor",
+      "hsnCode": "85015110",
+      "quantity": 10,
+      "unit": "NOS",
+      "unitPrice": 12500,
+      "gstRate": 18
+    },
+    {
+      "lineNumber": 2,
+      "sku": "ENC-OPT-2048",
+      "description": "Optical Incremental Rotary Encoder 2048 PPR",
+      "hsnCode": "90318000",
+      "quantity": 20,
+      "unit": "NOS",
+      "unitPrice": 3200,
+      "gstRate": 18
+    }
+  ],
+  "expectedSubtotal": 189000,
+  "expectedTax": 34020,
+  "expectedTotal": 223020
+}

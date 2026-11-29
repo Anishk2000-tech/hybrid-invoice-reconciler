@@ -1,0 +1,25 @@
+{
+  "grnNumber": "GRN-2026-1194",
+  "poNumber": "PO-2026-0842",
+  "receivedDate": "2026-11-24",
+  "lineItems": [
+    {
+      "lineNumber": 1,
+      "sku": "SRV-MTR-400W",
+      "description": "400W AC Brushless Servo Motor",
+      "hsnCode": "85015110",
+      "receivedQuantity": 10,
+      "acceptedQuantity": 10,
+      "rejectedQuantity": 0
+    },
+    {
+      "lineNumber": 2,
+      "sku": "ENC-OPT-2048",
+      "description": "Optical Incremental Rotary Encoder 2048 PPR",
+      "hsnCode": "90318000",
+      "receivedQuantity": 20,
+      "acceptedQuantity": 20,
+      "rejectedQuantity": 0
+    }
+  ]
+}

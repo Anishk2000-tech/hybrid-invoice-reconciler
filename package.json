@@ -1,0 +1,75 @@
+{
+  "name": "hybrid-invoice-reconciler",
+  "version": "1.0.0",
+  "description": "Deterministic vendor PDF invoice extractor and 3-way PO/GRN/GSTIN reconciler with hybrid local llama.cpp RPC and Groq/DeepInfra cloud failover.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./extractor": {
+      "types": "./dist/extractor.d.ts",
+      "import": "./dist/extractor.js"
+    },
+    "./router": {
+      "types": "./dist/router.d.ts",
+      "import": "./dist/router.js"
+    },
+    "./schemas": {
+      "types": "./dist/schemas.d.ts",
+      "import": "./dist/schemas.js"
+    },
+    "./gstin": {
+      "types": "./dist/gstin.d.ts",
+      "import": "./dist/gstin.js"
+    }
+  },
+  "bin": {
+    "hybrid-invoice-reconciler": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "tsx src/cli.ts",
+    "reconcile": "tsx src/cli.ts reconcile"
+  },
+  "keywords": [
+    "invoice-reconciliation",
+    "three-way-matching",
+    "gstin",
+    "hsn",
+    "pdf-extractor",
+    "llama-cpp",
+    "groq",
+    "deepinfra",
+    "openai-compatible",
+    "typescript",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "dotenv": "^18.0.10",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
